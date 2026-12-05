@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05 04:12:22 UTC+08:00",
+  "last_updated": "2026-12-06 03:45:29 UTC+08:00",
   "open_positions": [
     {
       "ticker": "AAPL",
@@ -28,9 +28,9 @@
       "quantity": 17792,
       "avg_cost_usd": 210.78,
       "held_since": "2026-07-24",
-      "current_price_usd": 227.18,
-      "running_pl_usd": 291788.67,
-      "running_pl_pct": 7.78,
+      "current_price_usd": 215.51,
+      "running_pl_usd": 84156.06,
+      "running_pl_pct": 2.24,
       "unattributed_sale_qty": 0.0,
       "data_incomplete": false
     },
@@ -50,9 +50,9 @@
       "quantity": 2254,
       "avg_cost_usd": 332.78,
       "held_since": "2026-01-16",
-      "current_price_usd": 291.71,
-      "running_pl_usd": -92571.8,
-      "running_pl_pct": -12.34,
+      "current_price_usd": 285.39,
+      "running_pl_usd": -106817.03,
+      "running_pl_pct": -14.24,
       "unattributed_sale_qty": 9568.0,
       "data_incomplete": true
     },
@@ -61,9 +61,9 @@
       "quantity": 7483,
       "avg_cost_usd": 100.23,
       "held_since": "2026-07-24",
-      "current_price_usd": 63.06,
-      "running_pl_usd": -278143.1,
-      "running_pl_pct": -37.08,
+      "current_price_usd": 58.51,
+      "running_pl_usd": -312190.77,
+      "running_pl_pct": -41.62,
       "unattributed_sale_qty": 0.0,
       "data_incomplete": false
     },
@@ -94,9 +94,9 @@
       "quantity": 10575,
       "avg_cost_usd": 70.92,
       "held_since": "2026-05-29",
-      "current_price_usd": 65.34,
-      "running_pl_usd": -59008.54,
-      "running_pl_pct": -7.87,
+      "current_price_usd": 64.56,
+      "running_pl_usd": -67257.03,
+      "running_pl_pct": -8.97,
       "unattributed_sale_qty": 0.0,
       "data_incomplete": false
     }
