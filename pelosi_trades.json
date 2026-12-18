@@ -18,8 +18,8 @@
     "est_price_usd": 188.18,
     "est_quantity": 3986,
     "est_price_on_report_usd": 202.48,
-    "current_price_usd": 192.02,
-    "pl_since_report_pct": -5.17,
+    "current_price_usd": 212.21,
+    "pl_since_report_pct": 4.81,
     "filing_date": "2026-08-21"
   },
   {
@@ -41,8 +41,8 @@
     "est_price_usd": 217.3,
     "est_quantity": 13806,
     "est_price_on_report_usd": 202.48,
-    "current_price_usd": 192.02,
-    "pl_since_report_pct": -5.17,
+    "current_price_usd": 212.21,
+    "pl_since_report_pct": 4.81,
     "filing_date": "2026-08-21"
   },
   {
@@ -64,8 +64,8 @@
     "est_price_usd": 100.23,
     "est_quantity": 7483,
     "est_price_on_report_usd": 92.13,
-    "current_price_usd": 53.65,
-    "pl_since_report_pct": -41.77,
+    "current_price_usd": 58.59,
+    "pl_since_report_pct": -36.41,
     "filing_date": "2026-08-21"
   },
   {
@@ -87,8 +87,8 @@
     "est_price_usd": 70.92,
     "est_quantity": 10575,
     "est_price_on_report_usd": 71.43,
-    "current_price_usd": 58.3,
-    "pl_since_report_pct": -18.38,
+    "current_price_usd": 58.93,
+    "pl_since_report_pct": -17.5,
     "filing_date": "2026-06-23"
   },
   {
@@ -110,8 +110,8 @@
     "est_price_usd": 332.78,
     "est_quantity": 2254,
     "est_price_on_report_usd": 330.54,
-    "current_price_usd": 266.0,
-    "pl_since_report_pct": -19.53,
+    "current_price_usd": 279.92,
+    "pl_since_report_pct": -15.31,
     "filing_date": "2026-01-23"
   },
   {
@@ -133,8 +133,8 @@
     "est_price_usd": 45.0,
     "est_quantity": 0,
     "est_price_on_report_usd": 31.38,
-    "current_price_usd": 36.49,
-    "pl_since_report_pct": 16.28,
+    "current_price_usd": 36.39,
+    "pl_since_report_pct": 15.97,
     "filing_date": "2026-01-23"
   },
   {
@@ -156,8 +156,8 @@
     "est_price_usd": 313.56,
     "est_quantity": 9568,
     "est_price_on_report_usd": 330.54,
-    "current_price_usd": 266.0,
-    "pl_since_report_pct": -19.53,
+    "current_price_usd": 279.92,
+    "pl_since_report_pct": -15.31,
     "filing_date": "2026-01-23"
   },
   {
@@ -179,8 +179,8 @@
     "est_price_usd": 273.76,
     "est_quantity": 54793,
     "est_price_on_report_usd": 248.35,
-    "current_price_usd": 326.57,
-    "pl_since_report_pct": 31.5,
+    "current_price_usd": 328.73,
+    "pl_since_report_pct": 32.37,
     "filing_date": "2026-01-23"
   },
   {
@@ -202,8 +202,8 @@
     "est_price_usd": 59.49,
     "est_quantity": 6304,
     "est_price_on_report_usd": 57.15,
-    "current_price_usd": 53.67,
-    "pl_since_report_pct": -6.09,
+    "current_price_usd": 54.24,
+    "pl_since_report_pct": -5.09,
     "filing_date": "2026-01-23"
   },
   {
@@ -225,8 +225,8 @@
     "est_price_usd": 114.19,
     "est_quantity": 26272,
     "est_price_on_report_usd": 113.21,
-    "current_price_usd": 126.24,
-    "pl_since_report_pct": 11.51,
+    "current_price_usd": 126.37,
+    "pl_since_report_pct": 11.62,
     "filing_date": "2026-01-23"
   },
   {
@@ -248,8 +248,8 @@
     "est_price_usd": 232.14,
     "est_quantity": 12923,
     "est_price_on_report_usd": 234.34,
-    "current_price_usd": 250.29,
-    "pl_since_report_pct": 6.81,
+    "current_price_usd": 259.43,
+    "pl_since_report_pct": 10.71,
     "filing_date": "2026-01-23"
   },
   {
@@ -271,8 +271,8 @@
     "est_price_usd": 272.36,
     "est_quantity": 55074,
     "est_price_on_report_usd": 248.35,
-    "current_price_usd": 326.57,
-    "pl_since_report_pct": 31.5,
+    "current_price_usd": 328.73,
+    "pl_since_report_pct": 32.37,
     "filing_date": "2026-01-23"
   },
   {
@@ -294,8 +294,8 @@
     "est_price_usd": 189.21,
     "est_quantity": 15855,
     "est_price_on_report_usd": 184.84,
-    "current_price_usd": 123.28,
-    "pl_since_report_pct": -33.3,
+    "current_price_usd": 137.77,
+    "pl_since_report_pct": -25.47,
     "filing_date": "2026-01-23"
   }
 ]
